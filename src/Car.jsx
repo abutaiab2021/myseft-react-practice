@@ -1,4 +1,4 @@
-export default function Car() {
+export default function Car(props) {
   function kwtohp(kw) {
     return kw * 2.36;
   }
@@ -26,7 +26,8 @@ export default function Car() {
   //   const hp = 218 * 1.36;
   return (
     <div className="card">
-      <h2>My Car</h2>
+      {props.brand && <h1>My car is {props.brand}!</h1>}
+      {/* <h2>My Car</h2>
       <p>
         My Car is {myObj.color} Brand {myObj.brand} and Price is {myObj.price}
       </p>
@@ -41,7 +42,7 @@ export default function Car() {
       <button onClick={myFunc} disabled={false}>
         Click Me
       </button>
-      <h1 style={myStyle}>My Car</h1>
+      <h1 style={myStyle}>My Car</h1> */}
     </div>
   );
 }

@@ -5,6 +5,7 @@ import Demo from "./Demo";
 import Football from "./Football";
 import Fruit from "./Fruit";
 import Goal from "./Goal";
+import MyCars from "./MyCars";
 import Son from "./Son";
 
 
@@ -13,11 +14,12 @@ function App() {
     <>
       <section id="center">
         <div>
-          <h1>Events!</h1>
-          <Goal isGoal={true}></Goal>
+          <h1>For Map Method()!</h1>
+          <MyCars></MyCars>
+          {/* <Goal isGoal={false}></Goal> */}
           {/* <Football></Football> */}
           {/* <Demo></Demo> */}
-          {/* <Car></Car> */}
+          {/* <Car brand="Hero"></Car> */}
           {/* <Fruit></Fruit> */}
           {/* <Son>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero sapiente nesciunt corrupti veritatis minima architecto expedita enim, magni quasi eligendi iusto et amet excepturi eum, laborum minus quibusdam quos quod?</p>

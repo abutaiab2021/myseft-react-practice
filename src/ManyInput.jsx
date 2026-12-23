@@ -28,6 +28,7 @@ const ManyInput = () => {
     alert(
       `First Name: ${inputs.firstName}
 Last Name: ${inputs.lastName}
+Full Name : ${inputs.firstName} ${inputs.lastName}
 Email: ${inputs.email}`,
     );
   };
@@ -80,6 +81,9 @@ Email: ${inputs.email}`,
 
         <p>First Name: {inputs.firstName}</p>
         <p>Last Name: {inputs.lastName}</p>
+        <p>
+          Full Name : {inputs.firstName} {inputs.lastName}
+        </p>
         <p>Email Address: {inputs.email}</p>
 
         {/* Form Submit Button */}

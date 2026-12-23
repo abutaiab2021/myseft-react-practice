@@ -9,6 +9,7 @@ import Goal from "./Goal";
 import ManyInput from "./ManyInput";
 import MyCars from "./MyCars";
 import MyForm from "./MyFrom";
+import Radio from "./Radio";
 import Son from "./Son";
 
 function App() {
@@ -17,7 +18,8 @@ function App() {
       <section id="center">
         <div>
           <h5>Many Input Field Manage Using One useState Function!</h5>
-          <Checkbox></Checkbox>
+          <Radio></Radio>
+          {/* <Checkbox></Checkbox> */}
           {/* <ManyInput></ManyInput> */}
           {/* <MyForm></MyForm> */}
           {/* <MyCars></MyCars> */}

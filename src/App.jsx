@@ -6,6 +6,7 @@ import Football from "./Football";
 import Fruit from "./Fruit";
 import Goal from "./Goal";
 import MyCars from "./MyCars";
+import MyForm from "./MyFrom";
 import Son from "./Son";
 
 
@@ -14,8 +15,9 @@ function App() {
     <>
       <section id="center">
         <div>
-          <h1>For Map Method()!</h1>
-          <MyCars></MyCars>
+          <h1>My Form Show Here!</h1>
+          <MyForm></MyForm>
+          {/* <MyCars></MyCars> */}
           {/* <Goal isGoal={false}></Goal> */}
           {/* <Football></Football> */}
           {/* <Demo></Demo> */}

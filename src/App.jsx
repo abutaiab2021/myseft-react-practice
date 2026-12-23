@@ -5,18 +5,19 @@ import Demo from "./Demo";
 import Football from "./Football";
 import Fruit from "./Fruit";
 import Goal from "./Goal";
+import ManyInput from "./ManyInput";
 import MyCars from "./MyCars";
 import MyForm from "./MyFrom";
 import Son from "./Son";
-
 
 function App() {
   return (
     <>
       <section id="center">
         <div>
-          <h1>My Form Show Here!</h1>
-          <MyForm></MyForm>
+          <h5>Many Input Field Manage Using One useState Function!</h5>
+          <ManyInput></ManyInput>
+          {/* <MyForm></MyForm> */}
           {/* <MyCars></MyCars> */}
           {/* <Goal isGoal={false}></Goal> */}
           {/* <Football></Football> */}

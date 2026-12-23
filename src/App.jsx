@@ -17,8 +17,8 @@ function App() {
       <section id="center">
         <div>
           <h5>Many Input Field Manage Using One useState Function!</h5>
-          {/* <Checkbox></Checkbox> */}
-          <ManyInput></ManyInput>
+          <Checkbox></Checkbox>
+          {/* <ManyInput></ManyInput> */}
           {/* <MyForm></MyForm> */}
           {/* <MyCars></MyCars> */}
           {/* <Goal isGoal={false}></Goal> */}

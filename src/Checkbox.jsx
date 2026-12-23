@@ -2,7 +2,11 @@ import React, { useState } from "react";
 
 const Checkbox = () => {
   // সব Input Field-এর Value সংরক্ষণের জন্য State তৈরি
-  const [inputs, setInputs] = useState({});
+  const [inputs, setInputs] = useState({
+    name: "Md.Abu Taib",
+    tomato: true,
+    onion: false,
+  });
 
   // Input পরিবর্তন হলে এই Function কাজ করবে
   const handleChange = (e) => {
@@ -56,7 +60,7 @@ const Checkbox = () => {
   };
 
   return (
-    <div>
+    <div className="card">
       <form onSubmit={handleSubmit}>
         {/* User-এর নাম নেওয়ার Input Field */}
         <label>My Name is: </label>

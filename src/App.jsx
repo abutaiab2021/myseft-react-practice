@@ -1,5 +1,6 @@
 import "./App.css";
 import Car from "./Car";
+import Checkbox from "./Checkbox";
 import Daughter from "./Daughter";
 import Demo from "./Demo";
 import Football from "./Football";
@@ -16,7 +17,8 @@ function App() {
       <section id="center">
         <div>
           <h5>Many Input Field Manage Using One useState Function!</h5>
-          <ManyInput></ManyInput>
+          <Checkbox></Checkbox>
+          {/* <ManyInput></ManyInput> */}
           {/* <MyForm></MyForm> */}
           {/* <MyCars></MyCars> */}
           {/* <Goal isGoal={false}></Goal> */}

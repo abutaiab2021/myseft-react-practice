@@ -2,7 +2,8 @@ import { useState } from "react"
 
 export default function MyForm() {
     const [name, setName] = useState("Jhon");
-    const [myText, setmyText] = useState("");
+    const [myText, setmyText] = useState(
+        `Village: \n P.O: \n Thana: \n Drist:`);
     function handleChange(e) {
         setName(e.target.value)
     }
